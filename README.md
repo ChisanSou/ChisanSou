@@ -1,16 +1,42 @@
-## Hello everyone 👋
+# My Digital Literacy & AI Portfolio
+## About me
 
-<!--
-**ChisanSou/ChisanSou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Status:** First-year student at the Cambodia Academy of Digital Technology (CADT)
+- **Major:** Computer Science
+- **Focus:** Building strong technical fundamentals alongside responsible, critical, and practical AI literacy.
 
-Here are some ideas to get you started:
+## What I Have Learned
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 1. AI Ethics
+- Understanding fairness, bias, and transparency in AI systems.
+- Practicing academic integrity and taking human accountability when using AI tools.
+
+### 2. Safety of Using AI
+- Protecting personal and sensitive data (never sharing passwords, private IDs, or confidential information in prompts).
+- Staying aware of risks such as misinformation, deepfakes, and phishing.
+
+### 3. Prompt Engineering
+- Writing clear, specific prompts with proper context, goals, and constraints.
+- Using roles, formatting instructions, and iterative follow-ups to get better outputs.
+
+### 4. How to Verify AI Output
+- Recognizing AI hallucinations and confident-sounding inaccuracies.
+- Fact-checking claims against reliable sources, official documentation, and hands-on testing.
+
+### 5. How to Use AI for Study
+- Breaking down complex Computer Science concepts into clear, step-by-step explanations.
+- Creating practice exercises, quizzes, and explanations to reinforce learning.
+- To make myself understand the lectures better 
+## Looking Ahead
+
+As I continue my Computer Science studies at CADT, I will keep updating this portfolio with new projects, notes, and practical applications of responsible AI.
+## My Goal
+-to get a job that has a good salary to support my family  .
+-get a change to develop my country.
+## Tools I used
+- Zotero: I use Zotero to Cite sources.
+- ChatGPT: to explain homework and lesson that I don't understand or the complicated exercises.
+- Gemini: To help myself understand more about what I have learned.
+## Contact Me 
+-A Professional Link (Don't have one).
+
