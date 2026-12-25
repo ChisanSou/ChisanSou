@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello everyone 👋
 
 <!--
 **ChisanSou/ChisanSou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
